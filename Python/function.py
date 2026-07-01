@@ -41,3 +41,51 @@ print(message)
 Information can be passed into functions as arguments. Arguments are specified after the function name, 
 inside the parentheses:'''
 
+#Function with single argument
+def my_function(fname):
+  print(fname + " Refsnes")
+
+my_function("Emil")
+my_function("Tobias")
+my_function("Linus")
+
+'''Parameters vs Arguments
+The terms parameter and argument can be used for the same thing: information that are passed into a function.
+
+From a function's perspective:
+A parameter is the variable listed inside the parentheses in the function definition.
+An argument is the actual value that is sent to the function when it is called.'''
+
+def my_function(name): # name is a parameter
+  print("Hello", name)
+
+my_function("Emil") # "Emil" is an argument
+my_function("Tobias") # "Tobias" is an argument
+
+
+'''Multiple Arguments'''
+def my_function(fname, lname):
+    print(fname + " " + lname)
+
+my_function("Emil", "Refsnes")
+
+
+'''default parameter value
+If we call the function without an argument, it uses the default value:'''
+def my_function(name="John"):
+    print("Hello", name)
+
+my_function("Emil")
+my_function()
+
+
+'''Arbitrary Arguments, *args
+If we do not know how many arguments that will be passed into our function, 
+we can add a * before the parameter name in the function definition.
+This way the function will receive a tuple of arguments, and can access the items accordingly:'''
+
+def my_function(*kids):
+  print("The youngest child is " + kids[2])
+
+my_function("Emil", "Tobias", "Linus")
+
