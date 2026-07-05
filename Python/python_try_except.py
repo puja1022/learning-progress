@@ -32,3 +32,30 @@ except:
   print("Something else went wrong")
 
 
+'''Else
+You can use the else keyword to define a block of code to be executed if no errors were raised:'''
+
+#The try block does not raise any errors, so the else block is executed:
+
+try:
+  print("Hello")
+except:
+  print("Something went wrong")
+else:
+  print("Nothing went wrong")
+
+
+'''Finally
+The finally block, if specified, will be executed regardless if the try block raises an error or
+ not. This can be useful to close objects and clean up resources:'''
+
+#The finally block gets executed no matter if the try block raises any errors or not:
+
+try:
+  print(x)
+except:
+  print("Something went wrong")
+finally:
+  print("The 'try except' is finished")
+  
+  
