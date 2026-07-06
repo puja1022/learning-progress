@@ -9,7 +9,7 @@ You can do this by running the following command in your terminal or command pro
 
 #The result is:
   '''
-  _______________________
+  ______________________
 | Good Mooooorning Moooo! |
   =======================
                        \
