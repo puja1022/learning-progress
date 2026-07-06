@@ -27,3 +27,25 @@ price = 49
 str = f"The price is {price:.2f} dollars"
 print(str)
 
+
+'''Perform Operations in F-Strings
+You can perform Python operations inside the placeholders.
+You can do math operations:'''
+
+price = 59
+tax = 0.25
+P = f"The price is {price + (price * tax)} dollars"
+print(P)
+
+#You can perform if...else statements inside the placeholders:
+
+age = 25
+print(f"You are {'an adult' if age>=18 else 'not an adult'}.")
+
+#You can also call functions inside the placeholders:
+def get_name():
+  return "John"
+print(f"Hello, {get_name()}!")
+print(f"Hi, {get_name().upper()}!") #This will work because the function is called and its return value is used.
+
+
