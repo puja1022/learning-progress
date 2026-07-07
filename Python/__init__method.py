@@ -25,3 +25,20 @@ class Person:
 
 person2 = Person("Bobby")
 print(f"Name: {person2.name}\n Age: {person2.age}")
+
+'''Multiple Parameters
+The __init__() method can have as many parameters as you need:'''
+
+class Employee:
+  def __init__(self, name, age, city, country):
+    self.name = name
+    self.age = age
+    self.city = city
+    self.country = country
+
+p1 = Employee("Linus", 30, "Oslo", "Norway")
+
+print(p1.name)
+print(p1.age)
+print(p1.city)
+print(p1.country)
