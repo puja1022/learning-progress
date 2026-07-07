@@ -40,3 +40,11 @@ del p1
 print(p1.x) #This will raise an error because p1 is deleted and no longer exists.
 
 
+'''The Pass Statement
+Since class definitions cannot be empty, but for some reason if you have a class definition with no 
+content, put in the pass statement to avoid getting an error.'''
+
+class Emptyclass:
+    pass 
+#now if we try to run the code, it will not raise an error 
+
