@@ -12,4 +12,16 @@ class Person:
         self.age = age
  
 person1 = Person("Aanya", 20)
-print(f"Name: {person1.name}\n Age: {person1.age}")              
+print(f"Name: {person1.name}\n Age: {person1.age}")    
+
+
+'''Default Values in __init__()
+You can also set default values for parameters in the __init__() method:'''
+
+class Person:
+    def __init__(self, name, age=21):
+        self.name = name
+        self.age = age
+
+person2 = Person("Bobby")
+print(f"Name: {person2.name}\n Age: {person2.age}")
