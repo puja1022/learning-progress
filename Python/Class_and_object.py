@@ -9,6 +9,7 @@ To create a class, use the keyword class:'''
 
 class Myclass:
     x = 5
+    y = 10
     
 '''Create Object
 Now we can use the class named Myclass to create objects:'''
@@ -17,5 +18,18 @@ Now we can use the class named Myclass to create objects:'''
 
 p1 = Myclass()
 print(p1.x)
+
+'''Creating the multiple objects of the same class'''
+#Create multiple objects from the Myclass class, and print the value of x for each object:
+
+obj1 = Myclass()
+obj2 = Myclass()
+obj3 = Myclass()
+
+print(f"The value of x is accessed from obj1:  {obj1.x}")
+print(f"The value of y is accessed from obj2: {obj2.y}")
+print(f"The sum of values of x and y is accessed from obj3: {obj3.x +obj3.y}")
+
+
 
 
