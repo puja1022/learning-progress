@@ -31,5 +31,12 @@ print(f"The value of y is accessed from obj2: {obj2.y}")
 print(f"The sum of values of x and y is accessed from obj3: {obj3.x +obj3.y}")
 
 
+'''Delete Object
+You can delete objects by using the del keyword:'''
+
+#Such as deleting the object named p1:
+del p1
+
+print(p1.x) #This will raise an error because p1 is deleted and no longer exists.
 
 
