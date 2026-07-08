@@ -60,8 +60,8 @@ class Student:
 S1 = Student("Aanya", 20)
 S2 = Student()
 
-s1.greet() # Output: Hello, my name is Aanya and I am 20 years old.
-s2.greet() # Output: Hello, my name is Liaana and I am 23 years old.
+S1.greet() # Output: Hello, my name is Aanya and I am 20 years old.
+S2.greet() # Output: Hello, my name is Liaana and I am 23 years old.
 
 
 
