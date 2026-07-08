@@ -44,3 +44,22 @@ print(f'City: {p1.city}')
 print(f'Country: {p1.country}')
 
 
+'''Self Parameter
+The self parameter is a reference to the current instance of the class, 
+and is used to access variables that belong to the class. 
+'''
+
+class Student:
+    def __init__(self, name = "Liaana", age = 23):
+        self.name = name
+        self.age = age
+        
+    def greet(self):
+        print(f'Hello, my name is {self.name} and I am {self.age} years old.')
+        
+S1 = Student("Aanya", 20)
+S2 = Student()
+
+
+
+
