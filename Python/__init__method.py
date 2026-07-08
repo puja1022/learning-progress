@@ -39,6 +39,6 @@ class Employee:
 p1 = Employee("Linus", 30, "Oslo", "Norway")
 
 print(p1.name)
-print(p1.age)
+print(f'Age: {p1.age}')
 print(f'City: {p1.city}')
 print(f'Country: {p1.country}')
