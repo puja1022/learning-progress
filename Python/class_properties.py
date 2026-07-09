@@ -59,4 +59,9 @@ Person.lastname = "Refsnes"
 print(p1.lastname)
 print(p2.lastname)
 
+'''Add New Properties
+You can add new properties to existing objects:'''
 
+
+p1.nationality = "Norwegian"
+print(p1.nationality)
