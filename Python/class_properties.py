@@ -62,6 +62,7 @@ print(p2.lastname)
 '''Add New Properties
 You can add new properties to existing objects:'''
 
-
+p1.age = 25
 p1.nationality = "Norwegian"
 print(p1.nationality)
+print(p1.age)
