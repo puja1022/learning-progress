@@ -22,3 +22,21 @@ print(p1.age)
 
 # We can also delete the properties of an object by using the del keyword:
 
+'''Class Properties vs Instance/Object Properties
+Properties defined inside __init__() belong to each object (instance properties).
+Properties defined outside methods belong to the class itself (class properties) 
+and are shared by all objects:
+'''
+class Human:
+  species = "Human" # Class property
+
+  def __init__(self, name):
+    self.name = name # Instance property
+
+p1 = Human("Emil")
+p2 = Human("Tobias")
+
+print(p1.name)
+print(p2.name)
+print(p1.species)
+print(p2.species)
