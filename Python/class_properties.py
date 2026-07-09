@@ -40,3 +40,23 @@ print(p1.name)
 print(p2.name)
 print(p1.species)
 print(p2.species)
+
+
+'''Modifying Class Properties
+When you modify a class property, it affects all objects:
+'''
+class Person:
+  lastname = ""
+
+  def __init__(self, name):
+    self.name = name
+
+p1 = Person("Linus")
+p2 = Person("Emil")
+
+Person.lastname = "Refsnes"
+
+print(p1.lastname)
+print(p2.lastname)
+
+
