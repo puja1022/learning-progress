@@ -47,4 +47,3 @@ content, put in the pass statement to avoid getting an error.'''
 class Emptyclass:
     pass 
 #now if we try to run the code, it will not raise an error 
-
