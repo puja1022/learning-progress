@@ -66,3 +66,4 @@ p1.age = 25
 p1.nationality = "Norwegian"
 print(p1.nationality)
 print(p1.age)
+
