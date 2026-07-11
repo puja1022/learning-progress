@@ -11,8 +11,8 @@ print(y) # Output : 5
 #The abs() function returns the absolute (positive) value of the specified number:
 
 z = abs(-7.25)
-print(z) # Output : 7.25
-
+print(z)# Output : 7.25
+print(abs(7.25)) # Output : 7.25
 
 #The pow() function returns the value of x to the power of y (xy):
 
