@@ -28,7 +28,7 @@ match day:
   case 4:
     print("Today isThursday")
   case 5:
-    print("Friday")
+    print("Today is Friday")
   case 6:
     print("Saturday")
   case 7:
