@@ -30,7 +30,7 @@ match day:
   case 5:
     print("Today is Friday")
   case 6:
-    print("Saturday")
+    print("Today is Saturday")
   case 7:
     print("Sunday")
 
