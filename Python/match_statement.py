@@ -20,7 +20,7 @@ match expression:
 day = 4
 match day:
   case 1:
-    print("Monday")
+    print("Today is Monday")
   case 2:
     print("Tuesday")
   case 3:
