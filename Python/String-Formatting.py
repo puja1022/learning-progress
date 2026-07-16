@@ -31,7 +31,7 @@ print(str)
 '''Perform Operations in F-Strings
 You can perform Python operations inside the placeholders.
 You can do math operations:'''
-
+##
 price = 59
 tax = 0.25
 P = f"The price is {price + (price * tax)} dollars"
