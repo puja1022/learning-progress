@@ -8,7 +8,7 @@ You can do this by running the following command in your terminal or command pro
 # pip install cowsay
 
 #The result is:
-  '''
+'''
   ______________________
 | Good Mooooorning Moooo! |
   =======================
@@ -22,4 +22,3 @@ You can do this by running the following command in your terminal or command pro
                               
                               '''
 
-##
