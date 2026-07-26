@@ -12,4 +12,3 @@ print("Hey I am a \"good girl\" \nand this viewer is also a good girl")
  
 print("hey","dear",sep="!",end=".Thank you")
 
-##
