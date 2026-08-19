@@ -47,5 +47,5 @@ def get_name():
   return "John"
 print(f"Hello, {get_name()}!")
 print(f"Hi, {get_name().upper()}!") #This will work because the function is called and its return value is used.
-#######
+######
 
