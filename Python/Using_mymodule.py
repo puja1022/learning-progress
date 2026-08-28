@@ -11,3 +11,10 @@ mymodule.show()
 from mymodule import Person
 print("\n")
 print("Today's talented student is Ms.", Person["name"])
+#
+#
+#
+#
+#
+#
+#
