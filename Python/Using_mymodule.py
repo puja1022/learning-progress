@@ -12,7 +12,13 @@ from mymodule import Person
 print("\n")
 print("Today's talented student is Ms.", Person["name"])
 print("She is", Person["age"], "years old and she is from", Person["country"])
-
+#
+3
+#
+e
+3
+4
+3
 
 
 
