@@ -18,7 +18,6 @@ print("She is", Person["age"], "years old and she is from", Person["country"])
 #
 #
 #
-#
 
 
 
