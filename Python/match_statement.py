@@ -33,5 +33,7 @@ match day:
     print("Today is Saturday")
   case 7:
     print("Sunday")
+  case _:
+    print("Invalid day")
 
 
