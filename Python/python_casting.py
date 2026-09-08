@@ -31,3 +31,5 @@ z = str(3.0)
 print(x)
 print(y)
 print(z)
+print("\n")
+# You can also use the type() function to determine the type of a variable.
