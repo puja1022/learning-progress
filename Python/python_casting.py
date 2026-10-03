@@ -36,6 +36,6 @@ print("Data Types")
 print(type(x))
 print(type(y))
 print(type(z))
-print("\n")
+
 
 
