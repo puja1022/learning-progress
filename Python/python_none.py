@@ -4,3 +4,6 @@ None is not the same as 0, False, or an empty string. It is a data type of its o
 
 x=None
 print(x)
+
+'''use type() to check the data type of None'''
+print(type(x))
