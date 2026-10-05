@@ -1,3 +1,6 @@
 '''None is a special constant in python that represents the absence of a value or a null value.
 It is an object of its own datatype, the NoneType. 
 None is not the same as 0, False, or an empty string. It is a data type of its own (NoneType) and only None can be None.'''
+
+x=None
+print(x)
