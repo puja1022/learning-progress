@@ -7,3 +7,11 @@ print(x)
 
 '''use type() to check the data type of None'''
 print(type(x))
+
+#comparing the none value with other values
+result=None
+if result is None:
+    print("result is NOne")
+else:
+    print("result is not None")   
+    
