@@ -32,8 +32,6 @@ print(x)
 print(y)
 print(z)
 print("\n")
-print("Data Types")
-print(type(x))
 
 
 
