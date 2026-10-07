@@ -18,5 +18,9 @@ else:
     
 '''None can be used as a default value for function arguments.'''
 def my_function(arg1, arg2=None):
+    if arg2 is None:
+        arg2 = []
+    arg2.append(arg1)
+    return arg2
 
     
