@@ -16,6 +16,6 @@ if result is None:
 else:
     print("result is not None")
     
-
+'''None can be used as a default value for function arguments.
 
     
