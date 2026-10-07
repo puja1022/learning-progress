@@ -16,6 +16,7 @@ if result is None:
 else:
     print("result is not None")
     
-'''None can be used as a default value for function arguments.
+'''None can be used as a default value for function arguments.'''
+def my_function(arg1, arg2=None):
 
     
