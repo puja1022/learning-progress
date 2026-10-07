@@ -12,6 +12,5 @@ print(type(x))
 result=None
 if result is None:
     print("result is NOne")
-else:
-    print("result is not None")   
+
     
