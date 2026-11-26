@@ -10,5 +10,3 @@ print(fruit[0:4]) #includeing 0 but not 4
 
 print(fruit[2:-2]) 
 print(fruit[-3:len(fruit)-1])
-print(fruit[0:len(fruit):2]) #slicing the string from 0 to length of string with step 2
-print(fruit[0:len(fruit):3]) #slicing the string from 0 to length of string with step 3
