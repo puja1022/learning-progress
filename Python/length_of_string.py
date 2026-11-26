@@ -10,4 +10,3 @@ print(fruit[0:4]) #includeing 0 but not 4
 
 print(fruit[2:-2]) 
 print(fruit[-3:len(fruit)-1])
-print(fruit[0:len(fruit)]) #print the whole string
